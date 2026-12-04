@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NexusLiveTrack.Web", "NexusLiveTrack.Web.csproj", "{D85E7C85-2D9A-405F-946E-279F814FE824}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D85E7C85-2D9A-405F-946E-279F814FE824}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D85E7C85-2D9A-405F-946E-279F814FE824}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D85E7C85-2D9A-405F-946E-279F814FE824}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D85E7C85-2D9A-405F-946E-279F814FE824}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82F721DF-CC36-401E-96FE-23A8388679A2}
+	EndGlobalSection
+EndGlobal

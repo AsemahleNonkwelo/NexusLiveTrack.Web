@@ -1,0 +1,6 @@
+@NexusLiveTrack.Web_HostAddress = http://localhost:5105
+
+GET {{NexusLiveTrack.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
